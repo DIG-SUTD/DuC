@@ -1,5 +1,6 @@
 # DuC: Resilient Random-Walk Learning via Duplication and Creation
 
+![Tests](https://github.com/FDI-Group/DuC/actions/workflows/tests.yml/badge.svg?branch=main)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Framework-orange)
 ![Version](https://img.shields.io/badge/Version-0.1.0-blue)

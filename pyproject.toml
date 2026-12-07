@@ -1,0 +1,49 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duc-rwl"
+version = "0.1.0"
+description = "Resilient random-walk learning via duplication and creation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+
+authors = [
+    {name = "Xingran Chen"},
+    {name = "Parimal Parag"},
+    {name = "Salim El Rouayheb"}
+]
+
+keywords = [
+    "decentralized intelligence",
+    "decentralized learning",
+    "random-walk learning",
+    "distributed optimization",
+    "resilient learning",
+    "population regulation",
+    "communication efficiency"
+]
+
+dependencies = [
+    "numpy",
+    "networkx",
+    "torch",
+    "tqdm"
+]
+
+[project.optional-dependencies]
+examples = [
+    "matplotlib",
+    "torchvision",
+    "jupyterlab"
+]
+
+dev = [
+    "pytest"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

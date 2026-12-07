@@ -1,0 +1,77 @@
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# Code analysis caches
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded datasets
+/data/
+
+# Generated experimental results
+/results/
+/outputs/
+/logs/
+/checkpoints/
+/runs/
+
+# Saved PyTorch models
+*.pt
+*.pth
+*.ckpt
+
+# Local development notebook
+/build_duc.ipynb
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE configuration
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example

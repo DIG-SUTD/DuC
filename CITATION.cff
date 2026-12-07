@@ -1,0 +1,89 @@
+
+cff-version: 1.2.0
+
+message: >
+  If you use DuC in your research, please cite the paper
+  specified in preferred-citation and the related papers
+  in references, as appropriate.
+
+title: "DuC: Resilient Random-Walk Learning via Duplication and Creation"
+
+type: software
+
+authors:
+  - family-names: Chen
+    given-names: Xingran
+  - family-names: Parag
+    given-names: Parimal
+  - family-names: El Rouayheb
+    given-names: Salim
+
+version: "0.1.0"
+
+license: MIT
+
+abstract: >
+  DuC is a Python research framework for resilient decentralized
+  random-walk learning. It combines walker duplication and creation
+  to sustain learning under Pac-Man attacks and enable autonomous
+  recovery from walker extinction. The framework supports the study
+  of population dynamics, model staleness, learning performance,
+  and communication efficiency.
+
+keywords:
+  - decentralized intelligence
+  - decentralized learning
+  - random-walk learning
+  - distributed optimization
+  - resilient learning
+  - population regulation
+  - Pac-Man attack
+  - communication efficiency
+
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Chen
+      given-names: Xingran
+    - family-names: Parag
+      given-names: Parimal
+    - family-names: El Rouayheb
+      given-names: Salim
+  title: "Create, Duplicate, or Be Eaten: Random-Walk Learning vs. the Pac-Man Attack"
+  collection-title: "Asilomar Conference on Signals, Systems, and Computers"
+  year: 2026
+  url: "https://xingranchen.com/publications/Asilomar.pdf"
+  notes: "Invited Paper"
+
+references:
+  - type: conference-paper
+    authors:
+      - family-names: Chen
+        given-names: Xingran
+      - family-names: Parag
+        given-names: Parimal
+      - family-names: Bhagat
+        given-names: Rohit
+      - family-names: Liu
+        given-names: Zonghong
+      - family-names: El Rouayheb
+        given-names: Salim
+    title: "Random Walk Learning and the Pac-Man Attack"
+    collection-title: "IEEE International Symposium on Information Theory (ISIT)"
+    year: 2026
+    url: "https://arxiv.org/abs/2508.05663"
+
+  - type: article
+    authors:
+      - family-names: Chen
+        given-names: Xingran
+      - family-names: Parag
+        given-names: Parimal
+      - family-names: Bhagat
+        given-names: Rohit
+      - family-names: El Rouayheb
+        given-names: Salim
+    title: "Self-Creating Random Walks for Decentralized Learning under Pac-Man Attacks"
+    journal: "IEEE Journal on Selected Areas in Communications"
+    year: 2026
+    url: "https://arxiv.org/abs/2601.07674"

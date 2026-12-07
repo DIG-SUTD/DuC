@@ -5,6 +5,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-Framework-orange)
 ![Version](https://img.shields.io/badge/Version-0.1.0-blue)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24918352.svg)](https://doi.org/10.5281/zenodo.24918352)
 
 DuC is a Python research framework for resilient decentralized
 random-walk learning in networked systems.
